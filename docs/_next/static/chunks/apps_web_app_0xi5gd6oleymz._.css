@@ -289,10 +289,6 @@
     top: calc(var(--space-1) * -6);
   }
 
-  .-top-6\.5 {
-    top: calc(var(--space-1) * -6.5);
-  }
-
   .-top-\[6px\] {
     top: -6px;
   }
@@ -355,6 +351,10 @@
 
   .-right-6 {
     right: calc(var(--space-1) * -6);
+  }
+
+  .-right-6\.5 {
+    right: calc(var(--space-1) * -6.5);
   }
 
   .-right-7\.5 {
@@ -1190,6 +1190,10 @@
     rotate: calc(var(--tilt) * 4 * -1deg);
   }
 
+  .-tilt-6 {
+    rotate: calc(var(--tilt) * 6 * -1deg);
+  }
+
   .-tilt-8 {
     rotate: calc(var(--tilt) * 8 * -1deg);
   }
@@ -1236,10 +1240,6 @@
 
   .tilt-8 {
     rotate: calc(var(--tilt) * 8 * 1deg);
-  }
-
-  .tilt-14 {
-    rotate: calc(var(--tilt) * 14 * 1deg);
   }
 
   .transform {

@@ -2426,8 +2426,8 @@
     animation: 7.6s linear infinite both counter-steps-module__ZO9vta__welcome;
   }
 
-  .counter-steps-module__ZO9vta__card2 {
-    animation: 7.6s linear infinite both counter-steps-module__ZO9vta__card2;
+  .counter-steps-module__ZO9vta__card1 {
+    animation: 7.6s linear infinite both counter-steps-module__ZO9vta__card1;
   }
 
   .counter-steps-module__ZO9vta__beep1 {
@@ -2499,7 +2499,7 @@
   }
 }
 
-@keyframes counter-steps-module__ZO9vta__card2 {
+@keyframes counter-steps-module__ZO9vta__card1 {
   0%, 55.921% {
     opacity: 0;
   }
