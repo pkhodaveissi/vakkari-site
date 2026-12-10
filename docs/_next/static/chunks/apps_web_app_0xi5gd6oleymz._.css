@@ -573,6 +573,10 @@
     margin-top: calc(var(--space-1) * 5.5);
   }
 
+  .mt-6 {
+    margin-top: calc(var(--space-1) * 6);
+  }
+
   .mt-6\.5 {
     margin-top: calc(var(--space-1) * 6.5);
   }
@@ -1244,6 +1248,10 @@
 
   .transform {
     transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+  }
+
+  .cursor-pointer {
+    cursor: pointer;
   }
 
   .snap-x {
@@ -2589,6 +2597,10 @@
     .hover\:bg-white:hover {
       background-color: var(--white);
     }
+  }
+
+  .disabled\:opacity-60:disabled {
+    opacity: .6;
   }
 
   @media not (min-width: 64rem) {
