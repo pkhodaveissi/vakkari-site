@@ -16,6 +16,7 @@ const local = (u) => { try { const url = new URL(u, origin); return /^(localhost
 
 // Every local file a page refers to, by the path it gets on the site.
 const files = new Map(); // site path -> absolute source URL
+files.set('/favicon.ico', new URL('/favicon.ico', origin).href); // no page links it: browsers and crawlers ask for it by name
 const sitePath = (url) => {
   let path = url.pathname;
   if (url.search) { // a static host can't answer by query string: give it a name of its own
@@ -72,6 +73,10 @@ for (const language of ['en', 'nl']) {
     css.rel = 'stylesheet';
     css.href = '/assets/soon.css';
     document.head.append(css);
+    // Google asks for an icon over 48 px and doesn't list SVG, and the product links no PNG over 32.
+    const big = document.createElement('link');
+    big.rel = 'icon'; big.type = 'image/png'; big.setAttribute('sizes', '192x192'); big.href = '/brand/icon-192.png';
+    document.querySelector('link[rel="apple-touch-icon"]').before(big);
     for (const [lang, path] of [['en', '/'], ['nl', '/nl/']]) {
       const alt = document.createElement('link');
       alt.rel = 'alternate'; alt.hreflang = lang; alt.href = SITE + path;
